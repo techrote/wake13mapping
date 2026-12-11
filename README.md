@@ -17,10 +17,10 @@ Human-scale rooms and close exterior thresholds. Use eye-height or deliberate th
 
 | UTC hourly slot | Purpose |
 |---|---|
-| :14 / :44 | Generate one cinematic room, arrival or matching connector view |
+| :14 | Generate one cinematic room, arrival or matching connector view |
 | :24 | Separate one useful cutout with real transparency and report registration |
 | :31 | Recover clean backing and, where useful, prototype an alternate state |
-| :18 / :48 | Extend a strong published scene with a matching connector, reverse angle or close-up |
+| :18 | Extend a strong published scene with a matching connector, reverse angle or close-up |
 | :54 | Validate fixed-camera toggles or layer swaps with pixel-level checks |
 
 Adjacent views use a pinned parent, shared landmarks and doorway handedness. A matching image is not proof that two rooms connect. The production schedules here feed the existing scene and cutout intake briefs in WAKE13.
