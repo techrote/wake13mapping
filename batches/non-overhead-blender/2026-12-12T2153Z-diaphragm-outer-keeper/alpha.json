@@ -1,0 +1,22 @@
+{
+  "prior-profile.png": {
+    "zero": 265785,
+    "partial": 2332,
+    "opaque": 120683
+  },
+  "outer-profile.png": {
+    "zero": 265785,
+    "partial": 2332,
+    "opaque": 120683
+  },
+  "outer-front.png": {
+    "zero": 174619,
+    "partial": 3133,
+    "opaque": 211048
+  },
+  "outer-raised.png": {
+    "zero": 265785,
+    "partial": 2332,
+    "opaque": 120683
+  }
+}

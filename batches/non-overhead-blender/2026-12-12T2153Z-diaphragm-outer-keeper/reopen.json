@@ -1,0 +1,12 @@
+{
+  "near": {
+    "volume_m3": 0.00011105500206850485,
+    "closed": true,
+    "vertices": 16
+  },
+  "far": {
+    "volume_m3": 0.00011105499662492466,
+    "closed": true,
+    "vertices": 16
+  }
+}
