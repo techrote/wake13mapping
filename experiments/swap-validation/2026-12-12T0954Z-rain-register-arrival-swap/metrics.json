@@ -1,0 +1,28 @@
+{
+  "origin": [
+    1224,
+    310
+  ],
+  "size": [
+    212,
+    102
+  ],
+  "transparent": 18266,
+  "opaque": 2495,
+  "partially_opaque": 863,
+  "changed_off": 4624,
+  "changed_on_vs_source": 1948,
+  "changed_original_opaque_crank_pixels_when_on": 0,
+  "changed_outside_union": 0,
+  "shaft_warm_samples_original": 152,
+  "shaft_warm_samples_off": 4,
+  "shaft_diagnostic_population": 282,
+  "pivot_local": [
+    37,
+    70
+  ],
+  "grip_local": [
+    180,
+    37
+  ]
+}

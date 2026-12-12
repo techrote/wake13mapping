@@ -1,0 +1,7 @@
+# Rain Register · arrival crank off/on admission check
+
+[Native crop](crop.png) and [full-plate scale](whole.jpg), original/off/on. No new image generation. Pin [1672×941 arrival RGB](https://github.com/techrote/wake13mapping/commit/e27fabc0ea78a130a0185684c86b26838a8ddc3f) `8ed24006b8c4adfd5c661834c91793370288a315`, [native crank RGBA](https://github.com/techrote/wake13mapping/commit/232cbf74080f0e621fb43c18552481a3bd1d4e85) `c381d3ed65c1a92bb93d4d829d0aaa3e19efe523`, [bounded backing RGBA](https://github.com/techrote/wake13mapping/commit/7ce204578f90d64e9d2af5c521d4f34e21755805) `8c6815782510d9abd85ce6291638e2b0e6aaacc0`. Both overlays are 212×102 at (1224,310), draw backing first and the crank second.
+
+0 changes outside layer support. Off changes 4,624 original RGB pixels; on still differs in 1,948 edge/overscan pixels. All 2,495 opaque crank samples return exactly, including local pivot (37,70) and grip (180,37); 18,266 samples are truly transparent and 863 partly transparent. No claimed physical holes in the solid crank. The off-state diagnostic warm traces in a hand-selected 282-pixel shaft band fall 152→4, but a faint diagonal coefficient and uneven fixed contact are still visually visible. No authored separate shadow. **HOLD for clean swap**, not a game interaction. Next work is a two-part repair: clear the faint shaft line under its own small gate, then separate the round pin from the fixed gear edge. The close-up view has different geometry and was not used for these measurements.
+
+[Exact comparison](verify.py) and [metrics](metrics.json).
