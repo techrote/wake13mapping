@@ -1,0 +1,67 @@
+{
+  "origin": [
+    1190,
+    398
+  ],
+  "dimensions": [
+    290,
+    250
+  ],
+  "trace_anchors": [
+    [
+      0,
+      182
+    ],
+    [
+      45,
+      185
+    ],
+    [
+      65,
+      185
+    ],
+    [
+      86,
+      187
+    ],
+    [
+      110,
+      188
+    ],
+    [
+      140,
+      188
+    ],
+    [
+      170,
+      188
+    ],
+    [
+      190,
+      187
+    ],
+    [
+      225,
+      187
+    ],
+    [
+      280,
+      183
+    ],
+    [
+      289,
+      183
+    ]
+  ],
+  "alpha_zero": 56296,
+  "alpha_partial": 15659,
+  "fore_pixels": 18478,
+  "empty_changed_under_matte": 42,
+  "fore_damaged_naive": 1535,
+  "fore_damaged_seated": 0,
+  "fore_rows_188_249_exact": 17980,
+  "confident_zero_handle_samples": 1614,
+  "handle_changed": 0,
+  "empty_changes_outside_reveal": 0,
+  "ordering_changed_pixels": 1535
+}
