@@ -1,0 +1,29 @@
+{
+  "opaque_fork": {
+    "pixels": 58234,
+    "differing": 0,
+    "max_channel_error": 0,
+    "diff_gt_8": 0
+  },
+  "feathered_fork": {
+    "pixels": 2233,
+    "differing": 2229,
+    "max_channel_error": 138,
+    "diff_gt_8": 1693
+  },
+  "shadow_only": {
+    "pixels": 30979,
+    "differing": 30810,
+    "max_channel_error": 65,
+    "diff_gt_8": 14119
+  },
+  "open_prong_7px": {
+    "pixels": 49,
+    "differing": 49,
+    "max_channel_error": 51,
+    "diff_gt_8": 40
+  },
+  "alpha_at_open_prong": 0,
+  "alpha_at_grip": 255,
+  "shadow_foreground_intersection": 0
+}
