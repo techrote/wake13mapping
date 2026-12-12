@@ -1,0 +1,31 @@
+{
+  "source_size": [
+    1672,
+    941
+  ],
+  "donor_native_size": [
+    1241,
+    1268
+  ],
+  "origin": [
+    1320,
+    235
+  ],
+  "dims": [
+    290,
+    295
+  ],
+  "gate": 37823,
+  "changed": 37754,
+  "outside_gate": 0,
+  "fixed_bracket_guard_pixels": 2022,
+  "fit_rgb_offset": [
+    -8.0,
+    3.0,
+    19.0
+  ],
+  "donor_fit_support": 10496,
+  "opaque_replay_peak": 0,
+  "partial_replay_mae": 24.17610062893082,
+  "visible_source_shadow_kept_separate": false
+}
