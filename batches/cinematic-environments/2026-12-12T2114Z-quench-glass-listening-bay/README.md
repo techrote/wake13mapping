@@ -1,0 +1,10 @@
+# Quench-Glass Listening Bay
+
+**Original 1672×941 RGB fixed-camera concept.** [Native plate](quench-glass-listening-bay.png) · [thumbnail](thumb.jpg) · [bench crop](bench-crop.jpg). A fixed amber trough with two porcelain clamps, dark bronze float with overhead stem, and a separate ear trumpet give three clear depth layers. The cyan hatch and visible step on the right are a distinct potential exit, not a verified link. First easy cutout is the trumpet; the float crosses the bright glass lip and needs layering/backing before replacement. Native inspection bounds x=[104,1175) y=[297,703). No image donor, plot content, baked lettering, runtime acceptance or license determination. Tags: fixed camera, orbital maintenance, amber glass, bronze, orig concepts.
+
+## Exact generation prompt
+An original cinematic first-person adventure location for WAKE13: the **Quench-Glass Listening Bay**, a human-sized service nook in decayed orbital infrastructure, camera low eye height from inside one offset entry. One practical centerpiece: a long shallow amber glass trough with two slim fixed porcelain clamps and a dark bronze float whose narrow rim can be cleanly isolated later. A worn ear trumpet and a short measuring coil rest on a matte indigo service slab, other details sparse. The composition is a low, broad bay rather than a corridor: foreground left a bench lip leads the eye to visible trough, to the right a distinct cool side hatch and a genuinely open, physically legible step. Strong warm stained-glass underlighting around the float; dead-blue rack reflections deeper in the bay. Material story is of tiny repeated repairs and shims, no holograms. Keep hinge/contact detail legible and don't let objects float. No men, no lettering, signs, UI, montage, exposition or franchises. Distinct close geometry, strong fixed perspective, photographic textured concept painting.
+
+- `quench-glass-listening-bay.png`: `d586420819598fa13fb957a080217c130a730262`
+- `thumb.jpg`: `718930df1daca87de8bade97b692aa8d2e278310`
+- `bench-crop.jpg`: `479cc08dd2569ae21940c9079ed0635b6e731645`
