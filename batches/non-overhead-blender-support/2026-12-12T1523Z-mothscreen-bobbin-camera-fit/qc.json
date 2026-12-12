@@ -1,0 +1,60 @@
+{
+  "target_image_crop_origin": [
+    970,
+    448
+  ],
+  "asset_opaque_extent": [
+    48,
+    5,
+    114,
+    52
+  ],
+  "trials": [
+    {
+      "camera_z_m": 0.1,
+      "iou": 0.807911617961511,
+      "fit_scale_width_px": 66,
+      "predicted_height_px": 53,
+      "source_height_px": 47,
+      "offset_px": [
+        0,
+        -2
+      ]
+    },
+    {
+      "camera_z_m": 0.16,
+      "iou": 0.7993686425815504,
+      "fit_scale_width_px": 66,
+      "predicted_height_px": 54,
+      "source_height_px": 47,
+      "offset_px": [
+        0,
+        -3
+      ]
+    },
+    {
+      "camera_z_m": 0.22,
+      "iou": 0.7974772249474422,
+      "fit_scale_width_px": 66,
+      "predicted_height_px": 54,
+      "source_height_px": 47,
+      "offset_px": [
+        0,
+        -3
+      ]
+    },
+    {
+      "camera_z_m": 0.28,
+      "iou": 0.8005627857896588,
+      "fit_scale_width_px": 66,
+      "predicted_height_px": 54,
+      "source_height_px": 47,
+      "offset_px": [
+        0,
+        -3
+      ]
+    }
+  ],
+  "selected": 0,
+  "strict_calibration": false
+}
