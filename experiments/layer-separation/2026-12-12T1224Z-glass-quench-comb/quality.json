@@ -1,0 +1,77 @@
+{
+  "dimensions": [
+    2103,
+    748
+  ],
+  "bbox_alpha_gt0": [
+    143,
+    19,
+    2065,
+    715
+  ],
+  "opaque": 1293,
+  "clear": 1161558,
+  "partial": 410193,
+  "sha256": "71bd99616b4fb85e76c071b5eae9608a837b7214a052207dbb204b97c9fbf242",
+  "inference_only_resize_roi": {
+    "origin_xy": [
+      980,
+      430
+    ],
+    "wh": [
+      660,
+      235
+    ]
+  },
+  "high_alpha_eroded_pixels": 34072,
+  "mean_abs_channel_on_inferred_core": 13.071720669953823,
+  "exact_rgb_in_inferred_core": 33,
+  "proposed_gap_1": {
+    "input_local_xy": [
+      78,
+      132
+    ],
+    "mapped_alpha": 0,
+    "source_rgb": [
+      99,
+      61,
+      40
+    ]
+  },
+  "proposed_gap_2": {
+    "input_local_xy": [
+      125,
+      146
+    ],
+    "mapped_alpha": 0,
+    "source_rgb": [
+      80,
+      48,
+      22
+    ]
+  },
+  "proposed_gap_3": {
+    "input_local_xy": [
+      159,
+      154
+    ],
+    "mapped_alpha": 0,
+    "source_rgb": [
+      201,
+      130,
+      68
+    ]
+  },
+  "grip": {
+    "input_local_xy": [
+      480,
+      130
+    ],
+    "mapped_alpha": 253,
+    "source_rgb": [
+      235,
+      215,
+      201
+    ]
+  }
+}
