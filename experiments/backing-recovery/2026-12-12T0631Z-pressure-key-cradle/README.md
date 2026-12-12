@@ -1,0 +1,11 @@
+# Calibrated Silence · pressure key absent
+
+[Source camera 1672×941](https://github.com/techrote/wake13mapping/blob/997ec75733cca7908e89e357809d7c27d1c6a0c6/batches/cinematic-environments/2026-12-12T0614Z-calibrated-silence/calibrated-silence.png), blob `c91d5fea48499d719cc7a73c1ea0414e3d1ac781`, [earlier moving-key cutout](https://github.com/techrote/wake13mapping/blob/c2e25ece84b8803a7fe2b827a30b9913393dddbf/experiments/layer-separation/2026-12-12T0624Z-pressure-key/pressure-key.rgba.png), `9b71655648d84a582ed4274876fd12126a80e806`. ImageGen input crop 290×153 at (344,514), `6784e79743e5745efd70a07b1ecf460ce720bac5`. [Original RGB donor](empty-donor.png) native 1727×911, `6d7fd081ba3176fcce482c654e25a1936180aa4e`. [Native local patch](cradle-reveal.rgba.png) `c8ce00b39e853bd4231a6ae24bcce5922338504c` at same crop origin, [2× proof](comparison.jpg) `cfcedf0ab95c686a287a880b31e8fc21604e34be`.
+
+[Reproduce](fit.py): fit only the generated backing to the crop; hand-bounded key silhouette with a 3 px blend, protecting both uprights. 8,950 pixels changed, zero outside mask, 3,496 explicit front and rear base guard samples unchanged. Gross key disappears and both brass holders stay in place. **HOLD for close-up eye:** donor leaves a brown nick in the purple paint and some prior shadow near the lip. No standalone front-occlusion matte or shadow admitted. Next isolate the front upright matte and inpaint the nick/shadow locally; test off and replaced states at exact framing. No puzzle, motion or engine claim.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Clean backing donor for this same WAKE13 close-up: remove ONLY the ivory-and-brass horizontal key with its round ceramic knob, so the two stationary brass uprights and shelf become an empty shallow key cradle. Leave the large purple block, fine brass lips, existing contact edges, color, dim warm light and camera unchanged. Rebuild the very narrow purple/black backdrop and floor hidden by the key only, kill the key's baking shadow, add no holes, lamps, people, graphics, labels or key substitute. Preserve the front upright around x=110 and rear/up-right retaining lip exactly in apparent location. The resulting crop is an opaque photographic backing donor, not a remodel of the bench or alternate viewpoint.
+
+</details>
