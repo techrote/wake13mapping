@@ -1,0 +1,7 @@
+# Thread Gauge · seat the modeled porcelain hanger
+
+[Exact donor](https://github.com/techrote/wake13mapping/blob/a3961308590a4693645e4acb22adffb6288b8fe0/batches/non-overhead-blender/2026-12-12T0553Z-thread-gauge/thread-gauge.blend) `c0ae45b511d8ac2a67d3345a93af57dce554375e`, [companion audit](https://github.com/techrote/wake13mapping/commit/24e3b84ab042f55cbd2fd6de1d72940960b67e92). No edits to the original, fixed yoke, ring, chain, lenses or cameras. This is inferred editable geometry, not a measured real mechanism.
+
+On a copy, sampled 882 offsets for the moving weight root and selected the smallest **(0, −0.015, +0.040)** model-unit offset with a nonzero small sampled gap and no intersecting triangles. Minimum bidirectional vertex-to-surface sample at frame 1 improved **0.03644→0.00118 model units**. All **112 integer frames** report zero surface overlap for the existing link 3 vs the hanger pair. Every fixed object matrix is unchanged at the compared frame. Reopened 58 objects in Blender 4.3.2 with no linked libraries; alpha renders are [source-facing seated](seat-0.png) and [detached reverse](seat-1.png) at 380×400 each. This does not prove exact continuous contact, through-hole physics, or a cast shadow at the target game camera. Follow up with a separate contact shadow if selected for compositing.
+
+[Editable blend](thread-gauge-seated.blend) `b7ae5c5d065dd76e8068f569cf6d8110bbf6f7a8` · [sample receipt](seat.json) · [reproduce](seat.py). Tags: cinematic, porcelain, contact refinement, detachable prop, fixed anchor, not runtime.
