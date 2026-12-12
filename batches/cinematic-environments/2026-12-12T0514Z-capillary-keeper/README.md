@@ -1,0 +1,13 @@
+# The Capillary Keeper
+
+05:14 UTC · [Original 1672×941 RGB](the-capillary-keeper.png), Git blob `555a87072050d9fbe423524029798dd0a1c0c85a`. Original cinematic fixed camera; no bitmap source, plot or licensing claim. [Brine Conservatory](https://github.com/techrote/entsta-maps/blob/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1100Z-brine-conservatory/es-016-the-brine-conservatory.png) is material/mood reference only.
+
+A wall-mounted ceramic pressure gauge is the near point of interest, with hanging copper collar against the lighter wall. Approximate collar body x=[420,540), y=[310,467); inspect isolated ring and link against plaster/piping separately. The lamp is environmental daylight rather than another bench lamp. The right amber door is legible at thumbnail scale; the landing rail stays fixed and a new scene would need a real reverse shot. Near right handle, doorway reveal and copper collar are candidate layers, not ready cutouts. The collar's side meets a pipe, so a clean off backing must restore both wall and lower pipe. No admitted puzzle, scene link or playable path.
+
+Tags: `cinematic` `threshold` `ceramic gauge` `copper collar` `sunlit vestibule`.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+An original human-scale fixed-camera point-and-click adventure image called The Capillary Keeper, dramatic cinematic composition in landscape 16:9. A narrow orbital condensate servicing threshold, viewed from shoulder height just behind the open near hatch onto a small room. On the left, nearest camera, a strange but functional pale ceramic drip gauge with an indigo-glass U tube and a removable palm-sized copper collar hanging from a short bracket. Its outline clearly separates against plain out-of-focus plaster and would be easy to inspect and cut out. On the right, the light is dusty evening amber through a walkable tall opening into a quiet exterior-looking service vestibule, with floor and threshold visible. Off-center camera, near metal arch framing and clear human scale. Behind the instrument a desaturated petroleum-blue cast iron pressure manifold visibly connects to a blackened sediment trap, small dribbles etched in grout, old green enamel at touch surfaces. Thick rough cast stone floors and air pipes, one bright highlight on the collar, subdued elsewhere. Entire original image, no people, no signage, no lettering, no menus, no charts, no copyrighted game reproduction. Not a side-scrolling cutaway; atmospheric and human scale, with the practical object and a readable navigation destination as separate focal points.
+
+</details>
