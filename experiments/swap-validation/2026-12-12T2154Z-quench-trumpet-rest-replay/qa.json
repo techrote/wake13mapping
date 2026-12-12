@@ -1,0 +1,68 @@
+{
+  "source": [
+    [
+      "plate.png",
+      "08c468f6810060843f2b1c4bc23ba0dc27dbabfe",
+      "batches/cinematic-environments/2026-12-12T2114Z-quench-glass-listening-bay/quench-glass-listening-bay.png",
+      "d586420819598fa13fb957a080217c130a730262"
+    ],
+    [
+      "trumpet.png",
+      "fecafe0cd48391d2461b8978c260ec49d415989d",
+      "experiments/layer-separation/2026-12-12T2124Z-quench-ear-trumpet/ear-trumpet.png",
+      "8f437b30a73bfea59487f0f6161a5e4e8199bf6c"
+    ]
+  ],
+  "original_origin": [
+    434,
+    486
+  ],
+  "asset_size": [
+    354,
+    179
+  ],
+  "crop": [
+    360,
+    420,
+    1090,
+    745
+  ],
+  "on_axis_rest": {
+    "position": [
+      434,
+      486
+    ],
+    "changed": 0,
+    "outside_alpha_changed": 0,
+    "old_opaque_pixels_not_under_new_alpha": 0,
+    "fixed_right_hardware_changes": 0,
+    "outside_union_changes": 0
+  },
+  "diagnostic_lift_24_px": {
+    "position": [
+      434,
+      462
+    ],
+    "changed": 26210,
+    "outside_alpha_changed": 0,
+    "old_opaque_pixels_not_under_new_alpha": 7525,
+    "fixed_right_hardware_changes": 0,
+    "outside_union_changes": 0
+  },
+  "fixed_guard_xyxy": [
+    831,
+    302,
+    1167,
+    704
+  ],
+  "alpha_zero": 37105,
+  "alpha_opaque": 25315,
+  "alpha_fractional": 946,
+  "photo_has_baked_trumpet": true,
+  "empty_backing_available": false,
+  "shadow": "Source only. No independent cast/contact shadow asset or removal.",
+  "preview_blobs": {
+    "mattes.jpg": "f61f6c52c5ec0c0e070e7c85590e7e9b2a5b9acb",
+    "proof.jpg": "5afe29211ec87bac77222ca4e06ef6bcda913e4e"
+  }
+}
