@@ -1,0 +1,30 @@
+{
+  "prior-profile.png": {
+    "width": 720,
+    "height": 540,
+    "exact_zero": 265733,
+    "exact_opaque": 120642,
+    "fractional": 2425
+  },
+  "profile-refit.png": {
+    "width": 720,
+    "height": 540,
+    "exact_zero": 265733,
+    "exact_opaque": 120642,
+    "fractional": 2425
+  },
+  "seated-refit.png": {
+    "width": 720,
+    "height": 540,
+    "exact_zero": 174562,
+    "exact_opaque": 211003,
+    "fractional": 3235
+  },
+  "raised-refit.png": {
+    "width": 720,
+    "height": 540,
+    "exact_zero": 265733,
+    "exact_opaque": 120642,
+    "fractional": 2425
+  }
+}

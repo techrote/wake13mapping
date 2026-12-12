@@ -1,0 +1,20 @@
+{
+  "blender": "4.3.2",
+  "objects": 46,
+  "linked_libraries": 0,
+  "parts": {
+    "One-piece cast keeper \u2022 far": {
+      "faces": 10,
+      "volume_m3": 9.505649593764766e-05
+    },
+    "One-piece cast keeper \u2022 near": {
+      "faces": 10,
+      "volume_m3": 9.505651605770673e-05
+    },
+    "Closed crescent casting": {
+      "faces": 258,
+      "volume_m3": 0.0006342725917649508
+    }
+  },
+  "key_children": 5
+}
