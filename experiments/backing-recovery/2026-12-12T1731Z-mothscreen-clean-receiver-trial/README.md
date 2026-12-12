@@ -1,0 +1,18 @@
+# Mothscreen Loft · clean receiver donor, bounded composite held
+
+The original [wide Mothscreen Loft](https://github.com/techrote/wake13mapping/commit/742980673751bf2264de81236cafee25554f63ab) `667fb8a8187d5264ea36e36eb81d8071799bd8af` remains unmodified. Use its exact crop 390×220 at (843,349) as the only ImageGen input `2ca0ef68b7df3d7e18b147da5c36cbd95c90f055`. [Native bobbin refit](https://github.com/techrote/wake13mapping/commit/104a753fe619f387b925513b92fa0e10d19aefa2) `156cefc153a88b2d4ff4957ceb6c11a9c0a75796` stays registered at (970,448), 144×69. No pose, lamp or movable area changes.
+
+[Donor](donor.png) (1670×942) cleanly depicts empty saddle at thumbnail, with no ivory spool or silhouette in its own wall. Scale it down to the exact crop; seven local correlation windows show shifts at most one pixel, although donor brightness/panel aging differ. [Trial off plate](off.png) is 1672×941 RGB at (0,0), fixed crop copied only through alpha support or two pixels immediately surrounding the **upper wall** boundary. Estimate a row RGB correction from 1,491 nearby currently visible wall pixels, not from receiver target pixels; use a short feather outside the mark. Changed **2,644 pixels**, 218 beyond original matte support but inside that bounded wall guard; all others exact. Nominal off scene does not change the bronze lip contours beyond the support and wall guard.
+
+[Visual proof](review.jpg): original / trial off / pinned matte replay. The clean donor eliminates the bright cloned spool in isolation; pasted off state still has a darker ceramic silhouette edge and a lighting seam along the wall, so **do not select the composite**. The 184 fractional pixels average 21.24/255 on direct masked donor, 17.24 on this colour-matched trial, previous less-clean pair 10.72. Next use stronger receiver illumination matching with measured annular controls, better patch ownership at the upper wall seam, and test the [approved-for-study shadow footprint](https://github.com/techrote/wake13mapping/commit/a31aaeb29acf291621e586cf086cb13a811eaeda) only once a clean, independently checked receiver is ready. Do not darken the old bake again. No free-moving prop, runtime or pickup acceptance.
+
+## Exact generation request
+```
+Inpaint only the ivory ceramic spool resting in the bronze two-lip bracket at center of this exact crop, as if the spool was lifted out before this same camera exposure. Leave the WHOLE bronze saddle including both protruding lips and the low connecting cradle, the black pickup slot is removed WITH the entire ivory spool, painted wall seam behind it remains horizontally continuous, bench surface visible deep in the saddle gap; same warm upper-right lamp and copper grunge. Remove the spool-shaped reflected wall halo and any kiln-white ghost entirely. Keep all surrounding geometry, lamp, pins, tools, jar and pincushion, table corners and cast shadows elsewhere exact; no reframing or relative movement. No new object in its place. The complete plate need not be respecified: simply preserve this crop and replace only the ceramic unit footprint with the textured warm metal wall and dark inner seat. Same cinematographic amber lighting, no words or UI.
+```
+[Exact fit](recover.py), run `python recover.py moth` in the scratch crop/donor directory with pinned inputs per script. [QC](qc.json). Tags: Mothscreen, held backing, matching color, independent receiver witness.
+
+## Git blobs
+- [off.png](off.png): `e1d88e9d0dbcfbf7de1a7d8607cd57c07b8e48b9`
+- [review.jpg](review.jpg): `935652c3bae705a3d6d4e176b3a4d436e9faec5e`
+- [donor.png](donor.png): `5df231f31e7180a4df5d19cdb7c1b494ca5d6e30`
