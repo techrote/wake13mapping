@@ -1,0 +1,86 @@
+{
+  "bobbin_closed": true,
+  "geom_width_m": 0.102,
+  "pickup_axis": [
+    0,
+    0,
+    0.0815
+  ],
+  "vertical_seating_adjustment_m": 0.003500000000000003,
+  "failed_initial_interference": {
+    "Saddle lip -1": 14,
+    "Saddle lip 1": 14,
+    "Separate bronze saddle foot": 0
+  },
+  "sampled_lift_m": 0.06,
+  "pin_count": 4,
+  "lift_overlaps": [
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    },
+    {
+      "Saddle lip -1": 0,
+      "Saddle lip 1": 0,
+      "Separate bronze saddle foot": 0
+    }
+  ],
+  "objects": 16,
+  "external_libraries": 0
+}
