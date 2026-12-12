@@ -1,0 +1,55 @@
+{
+  "origin_xy": [
+    620,
+    580
+  ],
+  "native_crop_size": [
+    520,
+    285
+  ],
+  "witness_axis": "image pixels; perspective not calibrated",
+  "witnesses": {
+    "cap_face_width": {
+      "image_xy": [
+        [
+          742,
+          721
+        ],
+        [
+          798,
+          717
+        ]
+      ],
+      "visual_length_px": 56.142675390472796,
+      "endpoint_pick_uncertainty_px": 5
+    },
+    "side_face_run": {
+      "image_xy": [
+        [
+          804,
+          723
+        ],
+        [
+          1043,
+          731
+        ]
+      ],
+      "visual_length_px": 239.13385373049965,
+      "endpoint_pick_uncertainty_px": 5
+    },
+    "front_bevel_rise": {
+      "image_xy": [
+        [
+          798,
+          676
+        ],
+        [
+          798,
+          711
+        ]
+      ],
+      "visual_length_px": 35.0,
+      "endpoint_pick_uncertainty_px": 5
+    }
+  }
+}
