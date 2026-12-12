@@ -1,0 +1,15 @@
+{
+  "origin": [
+    344,
+    514
+  ],
+  "native_crop": [
+    290,
+    153
+  ],
+  "key_zero_alpha": 35518,
+  "front_core_pixels": 1604,
+  "naive_changes_within_front_core": 6,
+  "matte_adjustments": 79,
+  "whole_plate_outside_changes": 0
+}
