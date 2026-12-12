@@ -1,0 +1,48 @@
+{
+  "size": [
+    1672,
+    941
+  ],
+  "origin": [
+    970,
+    448
+  ],
+  "exact_gate_only": true,
+  "changed": 2426,
+  "best": {
+    "dx": -1,
+    "dy": 0,
+    "rim": 24.34375,
+    "witnesses": [
+      14.997448979591837,
+      16.112519201228878
+    ]
+  },
+  "unshifted": {
+    "dx": 0,
+    "dy": 0,
+    "rim": 24.493055555555557,
+    "witnesses": [
+      18.016156462585034,
+      13.156298003072196
+    ]
+  },
+  "partial_replay_mae": 13.505434782608695,
+  "opaque_replay_exact": true,
+  "witness_boxes_local": [
+    [
+      6,
+      46,
+      34,
+      60
+    ],
+    [
+      115,
+      33,
+      143,
+      64
+    ]
+  ],
+  "diffusion_iterations": 320,
+  "donor_boundary_rim_mae": 24.34375
+}
