@@ -1,0 +1,25 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "crop_origin": [
+    345,
+    365
+  ],
+  "crop_size": [
+    512,
+    384
+  ],
+  "prop_alpha_origin": [
+    434,
+    486
+  ],
+  "changed_pixels": 48020,
+  "outside_mask_changed": 0,
+  "mask_nonzero": 48305,
+  "old_prop_support": 26261,
+  "old_prop_full_replacement": 26261,
+  "guard_fixture_x831_1167_y302_704_changed": 0,
+  "shadow": "Approximate selected footprint removed in this donor trial; detached contact-shadow asset not authored"
+}
