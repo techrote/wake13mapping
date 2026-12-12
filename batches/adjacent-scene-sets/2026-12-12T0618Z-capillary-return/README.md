@@ -1,0 +1,11 @@
+# Capillary Keeper · terrace return
+
+Source [Capillary Keeper](https://github.com/techrote/wake13mapping/blob/5f2e030a0a37c151f0838a210af0f1e6010feb13/batches/cinematic-environments/2026-12-12T0514Z-capillary-keeper/the-capillary-keeper.png), `555a87072050d9fbe423524029798dd0a1c0c85a`; both 1672×941 RGB. Room set capillary-keeper, candidate connector step onto terrace and turn back at eye height. The oval and brass jamb read as the same from opposite sides; handle changes from right frame edge to left, and the purple U-tube and twin dials move from the near left wall to the far right, coherent with a turn. Flagstone spacing, door relief and lamp-facing walls are approximate redrawn, not spatially solved. The outdoor rail and orbit arc are stylistically related, and the reverse reveals an implied interior end wall that wasn't established by the source. HOLD geometry and view continuity until a two-view plan locks threshold corners/handle side and an actual reachable interior camera. Tags: cinematic, reverse view, terrace, same-room candidate.
+
+[reverse.png](reverse.png) `d1621dae9ade6004712cb1cf315cb85a1c36a756` · [pair.jpg](pair.jpg) `44e11346d41a8ecb0a1f9d7b3496de7c90b80926`
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Next fixed point-and-click viewpoint for exactly the same original Capillary Keeper room. You are now one step beyond the same oval brass-lined doorway onto the warm terrace, facing back inside at roughly eye height. Show the same threshold with its oval corners, same brass handle from the opposite side (do not mirror arbitrarily), same repeating dark gray flagstones and decorated dark embossed jamb. The previously seen ivory cylindrical tube carrying a deep purple U-tube, copper cuff with one fixed chain on the wall, and pair of valve instruments should be glimpsed on the interior wall to frame right when looking back. Keep actual window/patch colors warm bronze, ochre, sepia, lavender, not another invented symmetrical room. Sunset from behind camera falls across threshold. Interior hallway has no new door, source architecture is preserved with a little occlusion natural to new camera. No characters or text. Landscape cinematic fixed room reverse, not zoomed crop or split panel.
+
+</details>
