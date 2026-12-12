@@ -1,0 +1,13 @@
+# Capillary Keeper · wall and pipe backing behind cuff
+
+05:31 UTC · First localized reveal, **HOLD for a clean off state**. [Original 1672×941 camera](https://github.com/techrote/wake13mapping/blob/5f2e030a0a37c151f0838a210af0f1e6010feb13/batches/cinematic-environments/2026-12-12T0514Z-capillary-keeper/the-capillary-keeper.png) blob `555a87072050d9fbe423524029798dd0a1c0c85a`. Exact 186×259 source crop at native (384,230), `3c750183ea5517ee05c18755567cc3b0066b989b`. [Fitted cuff](https://github.com/techrote/wake13mapping/blob/8678444ec22a34fcdb5198708012c42fc1d676d4/experiments/layer-separation/2026-12-12T0524Z-capillary-collar/collar.rgba.png) `0766976cd1f861d33cf6e86bc1db64aa0cd72f1a`.
+
+[Native 186×259 RGBA patch](collar-reveal.rgba.png) same origin, `49b65ae5ec5a17fe45301323e1f4c4f949d0bca4`; [original 1063×1480 donor](wall-donor.png) `10fd183ddd684c6b78af7556f24a8440e173c0bc`; [2× comparison](comparison.jpg) `d0af54788825e808ed6123b0d8811320dc7921c5`. [Fit](fit.py) builds support by dilating the cuff silhouette, feathering the boundary, masking the chain/contact zone and matching the donor’s plaster by (−1,+5,+11) RGB. It changes 18,636 pixels in 19,175 supported, zero in 14,660 explicitly guarded or elsewhere outside support.
+
+Gross cuff silhouette is removed, but the smooth pipe cutoff reads soft at 2× and the plaster retains a curved near-contact ghost. Existing fixed chain remains exact; 103 substantial cuff samples overlap the protected zone, so the lowest collar stub persists deliberately rather than erasing fixed metal. Next isolate a chain-contact foreground, then use two smaller repair masks for the curved wall ghost and seamless pipe edge. No recovered physically correct hidden pipe geometry, overscan, cast shadow or in-game swap.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+A very local backing-recovery donor for an existing fixed-angle 3D-style WAKE13 image crop. Recreate exactly the provided warm neutral plaster and brown metal pipe area. Remove the broad warm copper cuff cylinder and its very small upper attachment immediately touching the cylinder, then continue the plaster wall and the horizontal shadowed copper pipe naturally behind it with the existing seam and light. The pipe enters the crop from right around its lower-middle and should continue behind the former cuff only if that continuation is implied. Preserve every larger upper stationary chain link and mounting bracket at exactly the original positions. Preserve the original camera and crop, rough plaster grain, lighting on the fixed chain and unaltered hardware, no new objects, writing or shadows from the removed part. Opaque donor for a localized patch, not an edited full scene.
+
+</details>
