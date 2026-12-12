@@ -1,0 +1,13 @@
+# Thread Gauge · detachable porcelain counterweight
+
+04:24 UTC · [Pinned cinematic plate](https://github.com/techrote/wake13mapping/blob/a40f3624eff6cd1b54361332cc4a423a6e809dc5/batches/cinematic-environments/2026-12-12T0414Z-thread-gauge/thread-gauge.png) 1672×941 RGB, blob `113cd028452e3c1a192089f5e134d49f43083733`. Exact ImageGen source crop x=[1405,1620), y=[155,575), 215×420 RGB, blob `4fffc337ae38df8e70ed11ba68cdcc720ae501fa`.
+
+[Native fitted straight RGBA](weight.rgba.png) at (1405,155), blob `8fc768787ffffa1f53b529b75caf04ba0304b6ff`. [Fitted matte proof](preview.jpg) `b109909d794cca4f316cba9ee74733fe6d8ee944`; [897×1752 donor](donor.png) `d571208cb75d8baadb3b895e7e05eb83eab87dba`. [Transform](fit.py) clears weak alpha, trims to silhouette, resizes once to 125×337 and places at local (66,67). 67,107 clear / 22,495 partial / 698 opaque samples. Open hook throat sample points (121,104), (113,115), (111,120) are all exactly zero. Witnesses: hook top around local (122,68), ferrule at y≈223, bottom around y403. Main silhouette and ferrule read on both mattes; donor lower weight is a little wider at the shoulder and details redraw. These are approximate alignment points, not a qualified physical pivot.
+
+The chain links remain fixed; the upper hook partly passed behind one in the source. A separate chain matte and bounded wall reveal are needed for correct occlusion, plus a localized shadow/contact review. Do not composite over the still-baked weight or infer swing/inventory. No gameplay or pilot admission. Tags: `fixed view` `porcelain` `open hook throat` `needs fixed-chain matte`.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Extract only the ceramic hook and hanging porcelain counterweight from this exact tall native crop. Include the single attached brass ferrule band joining hook and flared weight. Keep the same orientation, hook tip and opening, precise profile, cracks and subdued reflected highlights, neck, slightly flattened bulbous base and angles. Remove BOTH bronze chain links above and overlapping the curved hook (the lowest link remains fixed to the gauge); the hook itself should be completed under the crossing collar only if needed for a natural ceramic edge. No mounting arm sliver, background, wall, shadow, hands, hoop, added studs, text or checkerboard. Keep the entire weight, original position and proportions within the reference, straight RGBA, fully transparent exterior including the open hook throat, fully opaque material with antialiasing only at the edge. This is a still exact-pose cutout for a cinematic point-and-click scene, not a redesigned object.
+
+</details>
