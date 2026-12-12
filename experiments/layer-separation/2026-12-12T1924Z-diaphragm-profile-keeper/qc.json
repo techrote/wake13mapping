@@ -1,0 +1,21 @@
+{
+  "source_size": [
+    1672,
+    941
+  ],
+  "origin": [
+    700,
+    638
+  ],
+  "size": [
+    365,
+    212
+  ],
+  "opaque_count": 48820,
+  "partial": 867,
+  "exact_zero": 27693,
+  "opaque_Rgb_mismatch": 0,
+  "mask_coord_hint": "3x display pixels, see mask.py",
+  "target_kind": "fixed keeper, not moving crescent",
+  "clean_backing": false
+}
