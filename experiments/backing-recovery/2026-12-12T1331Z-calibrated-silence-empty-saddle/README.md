@@ -1,0 +1,11 @@
+# Calibrated Silence: empty porcelain grip saddle
+
+[Original plate](https://github.com/techrote/wake13mapping/blob/a3961308590a4693645e4acb22adffb6288b8fe0/batches/cinematic-environments/2026-12-12T0614Z-calibrated-silence/calibrated-silence.png) `c91d5fea48499d719cc7a73c1ea0414e3d1ac781`, full 1672×941 at origin (0,0); [precise grip trace](https://github.com/techrote/wake13mapping/commit/b6145b456d31954a0cf7df85b97089ddaacd619a) blob `afd3d66322445c4a3f4748946a507da80050e8a3` at (380,550), 210×100.
+
+[Empty saddle](bare-grip-cradle.png) blob `ca328be61a567cd48253f08fb66b95825474287f`. ImageGen donor at 1536×1024 matched to the 384×256 source crop at (290,465) by 4:1 Lanczos reduction; no global field replacement. Source grip support plus a documented three-pixel apron confines the composite. **9,520 changed pixels, zero outside the saved mask.** All opaque grip pixels exactly reproduce source on replay, but mean absolute error in the edit region remains 4.53/255. [Original / removed / replay](contact-review.png) shows the lower saddle still has a hard dark tonal break close to the left foot. Keep the original for idle and hold a playable move until individual contact shadows and the rail grain seam are improved. Neither detached behavior nor exposure to another camera is qualified.
+
+[Native donor](donor.png) `08621661b9795ed21e1d76657e91d6fffba30874`, [mask](edit-mask.png), [QC](qc.json), [reproduce](recover.py). Tags: same camera, removable handle, true-alpha source trace, localized backing, shadow HOLD.
+
+## Exact ImageGen prompt
+
+Remove only the long white horizontal porcelain handle, including its small gold end collars, from this exact close crop. Reveal same locally dark plum-painted mounting rail behind it. Keep the two vertical brass cradle supports, whole tray and fasteners in place, keep every fixed rail and wall and upper bellows and camera the same. Keep the tray empty. Remove the corresponding dark handle contact shadow mainly toward the left, without affecting the tray or cast shadows of the two supports. The thin glancing amber practical light and existing dents remain. No new items, no text, do not zoom or redress. Preserve the source camera perspective and 3:2 framing. This is a localized donor backing patch only.

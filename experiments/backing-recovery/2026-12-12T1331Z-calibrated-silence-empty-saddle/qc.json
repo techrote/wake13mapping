@@ -1,0 +1,14 @@
+{
+  "source_size": [
+    1672,
+    941
+  ],
+  "donor_size": [
+    1536,
+    1024
+  ],
+  "changed_pixels": 9520,
+  "outside_changes": 0,
+  "replay_opaque_exact": true,
+  "replay_patch_MAE": 4.531932773109244
+}
