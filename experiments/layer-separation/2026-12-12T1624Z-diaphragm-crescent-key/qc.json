@@ -1,0 +1,40 @@
+{
+  "source_dims": [
+    1672,
+    941
+  ],
+  "origin": [
+    1320,
+    235
+  ],
+  "dims": [
+    290,
+    295
+  ],
+  "opaque": 14703,
+  "partial": 901,
+  "zero": 69946,
+  "fixed_zero_alpha_witness_crop_xy": [
+    [
+      69,
+      209
+    ],
+    [
+      185,
+      213
+    ],
+    [
+      16,
+      277
+    ],
+    [
+      263,
+      117
+    ],
+    [
+      113,
+      125
+    ]
+  ],
+  "opaque_rgb_exact": true
+}
