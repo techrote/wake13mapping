@@ -1,0 +1,12 @@
+# Mothscreen Loft · bench inspection camera
+
+[Exact wide source](https://github.com/techrote/wake13mapping/commit/742980673751bf2264de81236cafee25554f63ab), native RGB blob `667fb8a8187d5264ea36e36eb81d8071799bd8af`. New 1672×941 RGB same-room inspection view, approximately chest height. Original visible landmarks remain in the same readable order: mesh and tool cup left, porcelain bobbin center, warmer lamp and red pincushion right, partial open door edge at right. The generated close bronze saddle has a bigger continuous flange and the yellow pool/rim differ. Do not treat as exact crop, same-pose swap, or geometric camera match. Useful for understanding the contact and blind front socket as an optional look-closer, not a new pilot node; native layer work continues on the wide source. Next use this as a loose material witness for artist detail, while keeping the exact original trace for off/on tests.
+
+[Inspection PNG](inspection.png) · [wide above, inspection below](pair.jpg). Tags: cinematic, same-room candidate, repair bench, ceramic, no registration.
+
+Exact ImageGen prompt, with pinned wide picture supplied:
+
+> Create a NEW same-room inspection camera for the attached WAKE13 Mothscreen Loft plate, not an inpaint or another room. Move camera from entrance toward the bench, arriving at about chest height with a modest downward natural perspective and an 55mm feel. Main focus: the SAME single tiny honey-ivory ceramic bobbin with a blind oblong dark recess, nestled in exactly the SAME two short rounded bronze saddle cheeks, on the same scratch-marked wooden worktop. Keep original object order: small bronze pot and scissors to its left, red cloth pincushion behind/right, amber brass cage lamp directly above and right, torn repair net and cool curved glazings receding left. At right border, just the open rust-red porthole door frame and a fragment of the slate catwalk. Repeat the two saddle feet and curved fore-lip, do not add gears, controls or extra pipes to the bobbin. Keep separate short contact shadow tucked under porcelain only. Human touch proximity, warm workshop amber plus refracted cool orbital light, exceptional worn grain, dark readable shape silhouette with no baked text, symbols, UI or people. 1672x941 or equivalent widescreen. No claim this camera exists in the game.
+
+- `inspection.png`: `a761e226b9a05a394e566d14b1dabd4a727deb74`
+- `pair.jpg`: `3d6d101986189f6cfd1822f9cf978ad9208d4f27`
