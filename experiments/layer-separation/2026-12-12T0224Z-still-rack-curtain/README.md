@@ -1,0 +1,15 @@
+# Still-Rack · maroon curtain occluder
+
+02:24 UTC slot · **Fitted, uncalibrated transparency study.** [Pinned original](https://github.com/techrote/wake13mapping/blob/1fa95c1f16a22651f5823db8f22a9df1a6809587/batches/cinematic-environments/2026-12-12T0214Z-still-rack/the-still-rack.png), 1672×941 RGB, `4f6e2250d57427ed34d644e459bcb11de6d5bb1d`. Native donor reference crop 472×941 at (0,0), blob `5d6a1b5f2ffff9c039afbec9423eb2613ca3ae22`.
+
+[Raw donor](donor.png), 888×1771 straight RGBA, `2d256e4e3db238ff626c1e29e58fa13ff774d2c5`; [registered crop](maroon-curtain.rgba.png), 472×941 straight RGBA at origin (0,0) on full original canvas, `7f97ad50e73067a16470d3734a09747adea8ba89`. [Source, dark matte and light matte](matte-comparison.jpg) · [Exact row-profile and alpha transform](fit.py) · [QA](qa.json). Reproduce with pinned parent crop as curtain-crop.png; no registration outside that crop is implied.
+
+The raw redraw excludes the fixed brass rod and plate but retains folds where they once covered the cloth. It had genuine alpha outside but only 2,297 alpha samples in 32–222. The trial uses the visible edge profile and gives the curtain exploratory fractional coverage: 296,928 pixels in 32–222, 146,666 exactly clear, and no opaque pixels. Both mattes genuinely show through; waist near local x=243 at y=443. Top, left and bottom remain intentionally cropped and need overscan before any move. The cloth is duller, the draw alters specular light, and the original view and new crop are not pixel-identical. The brass rod still needs a separate exact front layer and its own contact shading or matte. No hard registration to the brass anchor, clean backing, calibrated transmission, runtime occlusion or puzzle state. Never apply over the original baked curtain.
+
+Tags: `fixed-camera` `foreground` `straight alpha` `translucent maroon` `fixed bracket excluded` `needs backing`.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Extract the burgundy translucent hanging curtain from this exact vertical close crop to a REAL straight-alpha PNG, fixed left foreground occluder. It exactly touches and continues beyond the top, left and bottom boundaries; do not recenter, add a free left edge, or add missing cloth beyond cropped frame. Preserve the pulled-in waist around y=445 of the 941 px reference, the upper-right taper, wide upper cloth and lower flutes. Preserve folds, dark red colour and fixed-camera look, but remove all the ceramic room on the right, its highlights baked through the fabric where possible, the brass holdback rod, the wall plate and visible anchor; those fixed metal parts are separate and DO NOT go with the fabric. Continue the wine cloth behind the rod. Have real partial opacity in the lit vertical flutes (allow a light and a dark matte behind the same fabric), stronger opacity in dark folds, exact alpha zero outside the cloth, no color wash or baked checkerboard; the silhouette remains narrow at the waist. Output the same tall portrait crop, fabric extends out left/top/bottom, no added hems, no captions, no new shadows, no room art. Match the exact supplied geometry.
+
+</details>
