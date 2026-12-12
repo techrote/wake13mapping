@@ -1,0 +1,21 @@
+{
+  "camera": "A \u00b7 Source-facing perspective",
+  "size": [
+    570,
+    600
+  ],
+  "hanger_box": [
+    378,
+    173,
+    453,
+    319
+  ],
+  "frame": 1,
+  "changing_only_shadow_visibility": "Independent chain link 3",
+  "opaque_pixels": 2798,
+  "changed_opaque": 898,
+  "gt2_opaque": 617,
+  "gt8_opaque": 301,
+  "mean_delta": 1.9860614724803431,
+  "alpha_changes": 0
+}
