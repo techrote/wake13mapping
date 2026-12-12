@@ -1,0 +1,16 @@
+{
+  "foreground_pixels": 18478,
+  "early_off_foreground_pixels_recovered": 42,
+  "fixed_exact_off_and_on": true,
+  "blue_pigment_diagnostic": 0,
+  "clear_handle_samples": 1614,
+  "native_crop_origin": [
+    1190,
+    398
+  ],
+  "native_crop_size": [
+    290,
+    250
+  ],
+  "all_changes_bounded": true
+}
