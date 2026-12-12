@@ -1,0 +1,23 @@
+{
+  "origin": [
+    970,
+    448
+  ],
+  "crop": [
+    144,
+    69
+  ],
+  "changed": 62,
+  "upper_fringe_samples": 62,
+  "maximum_rgb_adjustment": 40,
+  "upper_mae": [
+    18.5752688172043,
+    10.306451612903226
+  ],
+  "whole_fringe_mae": [
+    13.505434782608695,
+    10.719202898550725
+  ],
+  "outside_gate_differences": 0,
+  "alpha_exact": true
+}
