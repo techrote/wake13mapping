@@ -1,0 +1,34 @@
+{
+  "unchanged_transforms": 16,
+  "only_lips_changed": true,
+  "cutoff_local_z_m": 0.045,
+  "samples": 13,
+  "step_m": 0.005,
+  "intersections": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "lips": [
+    {
+      "name": "Saddle lip -1",
+      "widen_m": -0.0063,
+      "max_local_height_m": 0.0860000029206276
+    },
+    {
+      "name": "Saddle lip 1",
+      "widen_m": 0.0027,
+      "max_local_height_m": 0.0860000029206276
+    }
+  ]
+}
