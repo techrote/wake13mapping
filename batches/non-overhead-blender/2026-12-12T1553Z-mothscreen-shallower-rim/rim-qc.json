@@ -1,0 +1,30 @@
+{
+  "scale_above_spindle": 0.85,
+  "unchanged_pivot_m": [
+    0.0,
+    0.0,
+    0.08150000125169754
+  ],
+  "exact_axial_and_depth_coordinates": true,
+  "exact_lower_half": true,
+  "closed": true,
+  "sweep": [
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {},
+    {}
+  ],
+  "sweep_step_m": 0.005,
+  "fixed_objects": 7,
+  "object_count": 16,
+  "external_libraries": 0
+}
