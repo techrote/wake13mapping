@@ -1,0 +1,27 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "prop_size": [
+    354,
+    179
+  ],
+  "rest_origin": [
+    434,
+    486
+  ],
+  "lift_origin": [
+    434,
+    462
+  ],
+  "old_opaque_exposed_at_lift": 7525,
+  "original_opaque_unchanged_under_exposed_empty_base": 0,
+  "original_opaque_unchanged_under_exposed_negative_control": 7525,
+  "unchanged_background_outside_mask_and_new_prop": true,
+  "fractional_alpha": 946,
+  "clear_alpha": 37105,
+  "exact_rest_opaque_pixels": 25315,
+  "rest_total_changed_from_original": 22680,
+  "shadow": "No independent shadow. Rest rebuild is not source-exact as a full scene."
+}
