@@ -1,0 +1,31 @@
+{
+  "native": [
+    1672,
+    941
+  ],
+  "source_mask_exact": true,
+  "opaque_exact": true,
+  "exact_pose_mae": 4.531932773109244,
+  "right1_mae": 9.585714285714285,
+  "up1_mae": 12.17626050420168,
+  "regions": {
+    "knob": {
+      "mask_pixels": 3731,
+      "edge_pixels": 839,
+      "edge_mae": 14.60746920937624,
+      "edge_gt12": 530
+    },
+    "near_saddle": {
+      "mask_pixels": 1499,
+      "edge_pixels": 244,
+      "edge_mae": 34.377049180327866,
+      "edge_gt12": 202
+    },
+    "far_saddle": {
+      "mask_pixels": 1350,
+      "edge_pixels": 393,
+      "edge_mae": 19.40966921119593,
+      "edge_gt12": 256
+    }
+  }
+}
