@@ -1,0 +1,20 @@
+{
+  "dimensions": [
+    1672,
+    941
+  ],
+  "fork_origin": [
+    858,
+    586
+  ],
+  "shadow_nonzero": 30979,
+  "shadow_max": 168,
+  "changed_outside_prior_edit": 0,
+  "changed_outside_patch_or_foreground": 0,
+  "shadow_mask_mae_without": 39.31803264577079,
+  "shadow_mask_mae_with": 7.480422221504891,
+  "patch_mae_without": 13.044122452131862,
+  "patch_mae_with": 4.255003653602809,
+  "unchanged": 1519541,
+  "exact": false
+}
