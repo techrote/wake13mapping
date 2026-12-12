@@ -1,0 +1,12 @@
+# Mothscreen Loft · outward shelter run
+
+Original [loft view](https://github.com/techrote/wake13mapping/commit/742980673751bf2264de81236cafee25554f63ab) Git image blob `667fb8a8187d5264ea36e36eb81d8071799bd8af` and [door-facing return](https://github.com/techrote/wake13mapping/commit/45704e6a892ef6d8144830a75426797d2d75c527) blob `fd90165911787f37954ca1572c1848ea91a4e4c8` both supplied. New 1672×941 RGB forward exterior camera, at about 1.55 m eye-height by intent, not camera calibration. Retains open red porthole leaf, bronze jamb, enclosed curved steel bay, cobalt planet rim and gray grated level footpath with paired silver rails. A weather shelter at the far end reads as one next destination, not a confirmed portal. Door hardware and exterior amber lamp are not exact matches, and the rail terminus/floor plan remain unresolved. Candidate adjacency: doorway jamb beside camera → forward catwalk → weather shelter; return via existing left turn toward the loft. Keep as imagery only, no new gameplay link or pilot node.
+
+[Forward plate](forward.png) · [return above, forward below](pair.jpg). Tags: cinematic, exterior inspection, grated catwalk, route draft. Next make a minimal plan fixing lamp, jamb and rails before wiring travel.
+
+Exact ImageGen prompt:
+
+> New WAKE13 Mothscreen Loft linked-view candidate, using the two attached plates as exact visual guides. Stand on the SAME narrow grated exterior catwalk one meter out from the rust-red pressure door; turn away from the loft and look diagonally along the catwalk through the glazed steel orbital gantry, preserving the original bay curvature, gray grating, closely spaced twin-silver rail and cobalt planetary rim. The red single round-porthole leaf and its softly rounded bronze jamb linger as the near LEFT border, partial only, with a sliver of warm light on the same grating. Do not introduce a second nearby red door or change to a wider square room. Ahead show only one meaningful destination, a dented weather shelter landing wrapped in canvas and faded bronze shutters, behind a visible flush grate seam, path clear. At human eye level (roughly 1.55 m), close environmental storytelling, focused cool atmosphere and one warm side light. Still 1672×941, pressure vessel frame same material, no text, numbers, icons, HUD, actors or generic open spaceship corridor. New forward camera and distinct spatial witness, not a repeat of the reverse view.
+
+- `forward.png`: `2aa3f40bcef7f36f76af9f15e3f8d2289cb003e1`
+- `pair.jpg`: `b9f186cf37c31e4cc5a6c959c7aae899185245f7`
