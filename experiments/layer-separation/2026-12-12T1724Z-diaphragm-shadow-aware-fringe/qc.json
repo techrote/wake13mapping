@@ -1,0 +1,59 @@
+{
+  "origin": [
+    1320,
+    235
+  ],
+  "extent": [
+    290,
+    295
+  ],
+  "partial_cells": 901,
+  "changed_cells": 864,
+  "baseline": {
+    "partial_mae": 10.4598594154643,
+    "partial_p95": 45.0,
+    "exact_opaque": true
+  },
+  "before_shadow": {
+    "partial_mae": 24.17610062893082,
+    "partial_p95": 97.0,
+    "exact_opaque": true
+  },
+  "trial": {
+    "36": {
+      "partial_mae": 7.6799852016278205,
+      "partial_p95": 42.90000000000009,
+      "exact_opaque": true
+    },
+    "56": {
+      "partial_mae": 6.321124676285608,
+      "partial_p95": 38.0,
+      "exact_opaque": true
+    },
+    "76": {
+      "partial_mae": 5.474657787643359,
+      "partial_p95": 33.0,
+      "exact_opaque": true
+    },
+    "96": {
+      "partial_mae": 4.948205697373289,
+      "partial_p95": 31.0,
+      "exact_opaque": true
+    },
+    "0": {
+      "partial_mae": 4.179430262671106,
+      "partial_p95": 27.0,
+      "exact_opaque": true
+    }
+  },
+  "wrong_order_after_refit": {
+    "partial_mae": 21.111727709951904,
+    "partial_p95": 97.90000000000009,
+    "exact_opaque": true
+  },
+  "matte_change_max_code": 191,
+  "preserved_opaque": 14703,
+  "preserved_zero_alpha": 69946,
+  "fixed_bracket_guard_cells": 2022,
+  "changed_bracket_guard_cells": 0
+}
