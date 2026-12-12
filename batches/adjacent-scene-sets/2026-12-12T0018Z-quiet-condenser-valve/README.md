@@ -1,0 +1,15 @@
+# Quiet Condenser · valve inspection
+
+12 December 2026 · 00:18 UTC slot · Room set `quiet-condenser` · **Unregistered inspection candidate**, not a valve state or a new room.
+
+[Close view](quiet-condenser-valve.png): 1536×1024 RGB PNG, `8eb55f35565731cb89fee6d63b72757a08962a35`. [Exact forward donor](https://github.com/techrote/wake13mapping/blob/dfb014badb793c34cbd71e360ed6007d18bfcd51/batches/cinematic-environments/2026-12-11T2214Z-quiet-condenser/the-quiet-condenser.png): 1672×941 RGB, `6fd20832b76a1f2397c2132f52f51e439102cd6e`. Built-in ImageGen used the complete original frame, no crop or later transformation.
+
+**Tags:** same-room inspection · near-stationary camera · crescent valve · intact plumbing · mint enamel · return to full room.
+
+A move closer from the original camera, aimed toward the valve along the same side, at an intended lower reading height. The pale crescent, two copper pipes into one basin, hook on the left, blue dial on the right, and the warm right doorway reflection all track the source. The fastener pattern and some stone cracks drift, and the dial tick positions are illustrative; do not use them as a puzzle reading. No pan between plates, no claim of calibrated pose. Navigation study: open this still only from the valve hotspot in the forward view; back returns to that forward node, never an inferred door. Next: pin a reference needle position and hinge, then compare a fixed-camera valve variant against a registered clean backing. No state or runtime behavior claimed.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+Create a highly credible fixed-camera close inspection view of the exact valve shown in the attached WAKE13 Quiet Condenser artwork. Not an alternate state. Moving straight closer on the same side of the fixture, a tight landscape 3:2 inspection frame at eye/waist level, enough space to see the complete pale ceramic crescent handle, the black rounded six-bolt valve body, the two separate copper outlets and both water trickles ending in the existing shallow basin, and the existing deep-blue circular pressure dial to the upper right. Keep the crescent open upward with its same uneven patina, preserve the needle's approximate direction, show the same empty small hook to the LEFT, on the same cracked mint ceramic under chilly wet glazing. Valve facing same direction, no reflections in glass that imply a different room. Slight warm reflection from the distant amber door comes in from the right but the door itself is outside the close-up or a narrow unmistakable background sliver; no extra pipes, fittings, labels, text, numbers, logo, prompt, UI or human hands. Same camera side and physical handedness, the existing mount untouched, still photo suitable for an optional click to inspect the valve and return to the full Quiet Condenser view. Preserve the implied small orbital domestic scale and rough porcelain and enamel, shallow depth of field only behind the mechanism, don't fill the frame with generic glossy steampunk hardware. Cinematic believable still, not a new room and not a geometry cutaway.
+
+</details>
