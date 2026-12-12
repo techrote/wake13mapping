@@ -1,0 +1,31 @@
+{
+  "donor_size": [
+    1736,
+    906
+  ],
+  "donor_trim": [
+    292,
+    250,
+    1433,
+    653
+  ],
+  "reference_size": [
+    182,
+    95
+  ],
+  "origin": [
+    464,
+    617
+  ],
+  "fit": [
+    32,
+    30,
+    153,
+    69
+  ],
+  "center_open_alpha": 0,
+  "center_hole_pixels": 1518,
+  "clear": 14900,
+  "partial": 1977,
+  "opaque": 413
+}
