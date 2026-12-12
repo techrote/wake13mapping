@@ -1,0 +1,13 @@
+# The Safe Weight: return view
+
+[Two-view comparison](views.jpg) · [native reverse camera](safe-weight-return.png), 1672×941 RGB, `9fb52fc87f68dc46aec02d438b55c1b454b6898e`. Exact full-plate ImageGen input: [The Safe Weight](https://github.com/techrote/wake13mapping/commit/65f1e8d6460030294abfc8a6c6ffce9fbade6721), original blob `cd833213d788973319f513fc99080486177cc799`. Intended navigation: left-doorway forward from the terrace to the court; forward through framed return from this candidate. Both eye-height views at intended ~45mm, not solved camera calibration. Scene-set ID `safe-weight`.
+
+The same ochre cloth, green vitreous wall, ceramic collars, round window, gray guardrail and now distant blue weight are visible. Door hinges switch screen side plausibly for a reverse angle; the return aperture and continuous terrace floor are readable. The clay jars now appear on the near court side, and doorway risers are more pronounced. Hold exact geometry/dual-view registration; jar placement (or removal) and riser count need one correction or explicit authored interpretation before wiring a link. The blue object here is a landmark only, not a second interaction. No gameplay, continuity proof or official authored link.
+
+Tags: cinematic, adjacent reverse, point-and-click, terrace, balance, malachite, continuity hold.
+
+<details><summary>Exact ImageGen prompt</summary>
+
+WAKE13 point-and-click companion viewpoint to the attached original The Safe Weight. Generate ONLY the reverse view of the same calibration terrace, like the player walked through the open doorway on the left of the reference, then turned to look BACK from the brighter exchange court. Eye height ~1.5m, ~45mm, level horizon. Keep the doorway in slightly right center foreground; repeat its thick rusty jamb, open door now viewed from the other side on the corresponding hinge, uneven three flagstones, and the warm ochre hanging awning visible through its opening. Beyond it, show the BACK or side of the malachite counter, the same small silk-blue U-handled mass and rusted double-pan balance as a distant right-to-left reversed landmark; round tar-framed window appears to its other side, now viewed obliquely. Maintain the white ceramic insulators, handmade green wall, clay jar by jamb and bronze guard rail. Don't duplicate the weight, the doorway, or the circular window. Let this nearer court have russet tilework, worn ash stone, and soft shadow. Clear unobstructed return threshold. Original cinematic atmospheric 16:9, photograph-like material detail, no text, signage, symbols, people, arrows or UI. This should look like a coherent reverse camera, not an alternate take or flip of original.
+
+</details>
