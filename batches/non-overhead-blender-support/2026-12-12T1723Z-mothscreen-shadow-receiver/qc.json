@@ -1,0 +1,87 @@
+{
+  "scores": [
+    {
+      "light": "amber",
+      "valid_visible_saddle": 2509,
+      "shadow_count_at_0.10": 745,
+      "shadow_bounds": [
+        34,
+        28,
+        114,
+        63
+      ],
+      "mean_alpha_on_shadow": 0.6093787945173119,
+      "old_backing_mae_on_shadow": 0.0,
+      "trial_mae_on_shadow": 50.26168872432212,
+      "mae_visible_before": 0.0,
+      "mae_visible_after": 15.474423102529952,
+      "off_positive_rgb_unavailable": false,
+      "alpha_unchanged_between_cycles_renders": true
+    },
+    {
+      "light": "cool",
+      "valid_visible_saddle": 2509,
+      "shadow_count_at_0.10": 700,
+      "shadow_bounds": [
+        51,
+        28,
+        131,
+        67
+      ],
+      "mean_alpha_on_shadow": 0.8723483299935652,
+      "old_backing_mae_on_shadow": 0.0,
+      "trial_mae_on_shadow": 136.31863964482653,
+      "mae_visible_before": 0.0,
+      "mae_visible_after": 38.07119779869058,
+      "off_positive_rgb_unavailable": false,
+      "alpha_unchanged_between_cycles_renders": true
+    },
+    {
+      "light": "fill",
+      "valid_visible_saddle": 2509,
+      "shadow_count_at_0.10": 547,
+      "shadow_bounds": [
+        57,
+        28,
+        133,
+        62
+      ],
+      "mean_alpha_on_shadow": 0.5918621825519049,
+      "old_backing_mae_on_shadow": 0.0,
+      "trial_mae_on_shadow": 56.788756897850774,
+      "mae_visible_before": 0.0,
+      "mae_visible_after": 12.655249337854366,
+      "off_positive_rgb_unavailable": false,
+      "alpha_unchanged_between_cycles_renders": true
+    }
+  ],
+  "registration_iou_and_offset": [
+    0.8302735106781566,
+    0,
+    0
+  ],
+  "source_transform": [
+    [
+      0.264,
+      0.0,
+      13.943999999999996
+    ],
+    [
+      0.0,
+      0.264,
+      -14.536000000000001
+    ]
+  ],
+  "source_camera_px": [
+    512,
+    320
+  ],
+  "output_origin": [
+    970,
+    448
+  ],
+  "output_size": [
+    144,
+    69
+  ]
+}
