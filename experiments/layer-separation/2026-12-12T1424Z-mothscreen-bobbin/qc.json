@@ -1,0 +1,16 @@
+{
+  "origin": [
+    970,
+    448
+  ],
+  "size": [
+    144,
+    69
+  ],
+  "opaque": 2242,
+  "partial": 184,
+  "zero": 7510,
+  "opaque_rgb_exact": true,
+  "partial_inferred": true,
+  "aperture_kept_opaque": true
+}
