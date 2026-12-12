@@ -1,0 +1,28 @@
+{
+  "origin": [
+    1224,
+    310
+  ],
+  "source_dimensions": [
+    1672,
+    941
+  ],
+  "source_crop": [
+    212,
+    102
+  ],
+  "donor_dimensions": [
+    1665,
+    945
+  ],
+  "changed_pixels": 4624,
+  "outside_support_changed": 0,
+  "overscan_pixels": 1299,
+  "fixed_gear_witness_pixels": 1935,
+  "provenance_sha256": {
+    "source.png": "90df810d4a71214f0af07eddedbc84ee4efd417413b9edf13cdcb0a16a1ed85f",
+    "matte.png": "a470cae7db7d94944d5b476ff2f169c2bc2daef1910e88fd58d9ea9c1f26432d",
+    "donor.png": "44f4d297cf68f9af5160945df6107b8b53976bac2de831d76d296db0c4572d78",
+    "crank-backing.rgba.png": "f685f0986d7f08798486bab6a79da01bddbd94b891945896e16988e0303f8915"
+  }
+}
