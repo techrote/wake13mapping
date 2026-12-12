@@ -1,0 +1,9 @@
+# Mothscreen Loft · keep the bronze lip witnesses separate from the ceramic fit
+
+Exact [revised editable bobbin](https://github.com/techrote/wake13mapping/commit/051f0b6ac0cff88a9affd78b8cdd00b4bd46ee5e) blob `afdf97b3f9f370bb5cffc1a50d8c7a6c84db5bce`; [native trace](https://github.com/techrote/wake13mapping/commit/5f0246a8ad1e6be2202671488746177a36a8ebd4) `721747493d432da92c6720ca142020f2a8f5c8fa` at (970,448) in the [1672×941 source](https://github.com/techrote/wake13mapping/commit/742980673751bf2264de81236cafee25554f63ab) `667fb8a8187d5264ea36e36eb81d8071799bd8af`.
+
+At five Blender 4.3.2 perspective variants, independently render bobbin and each lip in 512×320 masks. Fit the bobbin to 66 px native width with a translation-only final search, then apply that same transform to the tops of both bronze lip silhouettes. Compare with manually picked plate lip apexes near (1010.75,472.0)/(1090.5,472.75), about ±1 px annotation uncertainty. No lip or camera fitting to the plate afterwards. [Overlay](lip-witness.png), orange observed, cyan projected, visualized at 4×.
+
+Best combined lip case x=.011m/z=.10m: bobbin IoU .824 with no final translation, lip errors **4.16 / 1.78 px**. The observed lips are ~79.75 px apart horizontally, modeled 73.92; both x residuals point inward, so sliding the whole frame won't fix them together. Higher camera z=.16/.22m mainly increases the mean lip error to 3.6/4.1 px, despite very similar ceramic silhouette IoU. This is a width diagnosis, not a calibrated camera or explicit contact pose.
+
+Keep the editable hero untouched. Next test a widened pair of lip apex profiles (around +5.8 px total projected separation) on a copy while holding the foot and seated collision sweep, then rerun both lip and shadow witnesses. [Render script](fit_scene.py) · [fit script](check_anchors.py) · [all five receipts](qc.json).
