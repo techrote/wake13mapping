@@ -1,0 +1,110 @@
+{
+  "partial": 184,
+  "upper_partial": 69,
+  "opaque": 2242,
+  "alpha_zero": 7510,
+  "witness_xy": [
+    [
+      953,
+      475
+    ],
+    [
+      1118,
+      473
+    ],
+    [
+      1010,
+      527
+    ]
+  ],
+  "models": [
+    {
+      "back": 0,
+      "matte": 0,
+      "upper_mae": 17.6280193236715,
+      "partial_mae": 13.505434782608695,
+      "opaque_peak": 0,
+      "outside_support_back_changes": 0,
+      "near_support_off_mask_cells": 0,
+      "off_mask_near_support_delta_max": 0,
+      "witness_rgb_delta_max": [
+        0,
+        0,
+        0
+      ],
+      "shift_stress": {
+        "[0, 0]": 13.505434782608695,
+        "[-1, 0]": 37.53623188405797,
+        "[1, 0]": 20.96014492753623,
+        "[0, -1]": 26.088768115942027,
+        "[0, 1]": 38.19384057971015
+      }
+    },
+    {
+      "back": 0,
+      "matte": 1,
+      "upper_mae": 10.198067632850242,
+      "partial_mae": 10.719202898550725,
+      "opaque_peak": 0,
+      "outside_support_back_changes": 0,
+      "near_support_off_mask_cells": 0,
+      "off_mask_near_support_delta_max": 0,
+      "witness_rgb_delta_max": [
+        0,
+        0,
+        0
+      ],
+      "shift_stress": {
+        "[0, 0]": 10.719202898550725,
+        "[-1, 0]": 37.697463768115945,
+        "[1, 0]": 20.838768115942027,
+        "[0, -1]": 26.2481884057971,
+        "[0, 1]": 37.15036231884058
+      }
+    },
+    {
+      "back": 1,
+      "matte": 0,
+      "upper_mae": 22.690821256038646,
+      "partial_mae": 15.403985507246377,
+      "opaque_peak": 0,
+      "outside_support_back_changes": 284,
+      "near_support_off_mask_cells": 262,
+      "off_mask_near_support_delta_max": 71,
+      "witness_rgb_delta_max": [
+        0,
+        0,
+        0
+      ],
+      "shift_stress": {
+        "[0, 0]": 15.403985507246377,
+        "[-1, 0]": 40.34239130434783,
+        "[1, 0]": 21.79891304347826,
+        "[0, -1]": 26.38586956521739,
+        "[0, 1]": 41.585144927536234
+      }
+    },
+    {
+      "back": 1,
+      "matte": 1,
+      "upper_mae": 17.44927536231884,
+      "partial_mae": 13.43840579710145,
+      "opaque_peak": 0,
+      "outside_support_back_changes": 284,
+      "near_support_off_mask_cells": 262,
+      "off_mask_near_support_delta_max": 71,
+      "witness_rgb_delta_max": [
+        0,
+        0,
+        0
+      ],
+      "shift_stress": {
+        "[0, 0]": 13.43840579710145,
+        "[-1, 0]": 40.507246376811594,
+        "[1, 0]": 21.610507246376812,
+        "[0, -1]": 26.422101449275363,
+        "[0, 1]": 40.54347826086956
+      }
+    }
+  ]
+}
