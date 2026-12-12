@@ -1,0 +1,22 @@
+{
+  "local_crop": [
+    970,
+    448,
+    144,
+    69
+  ],
+  "only_upper_mask": true,
+  "added_three_px_fringe_support": true,
+  "changes_to_original_base_outside_previous_support": 284,
+  "change_count": 1274,
+  "outside_changes": 0,
+  "upper_replay_mae": [
+    10.306451612903226,
+    18.29032258064516
+  ],
+  "fractional_replay_mae": [
+    10.719202898550725,
+    13.43840579710145
+  ],
+  "solid_replay_exact": true
+}
