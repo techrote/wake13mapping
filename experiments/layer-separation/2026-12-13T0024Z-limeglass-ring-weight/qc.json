@@ -1,0 +1,21 @@
+{
+  "size": [
+    1536,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "alpha_bbox": [
+    215,
+    567,
+    557,
+    747
+  ],
+  "transparent": 1537008,
+  "opaque": 32121,
+  "partial": 3735,
+  "ring_open": 0,
+  "solid": 255
+}
