@@ -1,0 +1,55 @@
+{
+  "status": "PASS for separated shadow switch; HOLD for polished pickup",
+  "size": [
+    1536,
+    1024
+  ],
+  "roi": [
+    199,
+    535,
+    590,
+    767
+  ],
+  "offset": [
+    10,
+    -28
+  ],
+  "hole_xy": [
+    243,
+    675
+  ],
+  "records": {
+    "REST: shadow at its anchor": {
+      "outside_changed_vs_source": 0,
+      "old_footprint_exact_background": 0,
+      "old_footprint_samples": 8319,
+      "native_shadow_footprint_residual": 7101,
+      "moved_shadow_footprint_residual": 4871,
+      "hole_matches_background": false
+    },
+    "LIFT: contact shadow off": {
+      "outside_changed_vs_source": 0,
+      "old_footprint_exact_background": 8319,
+      "old_footprint_samples": 8319,
+      "native_shadow_footprint_residual": 0,
+      "moved_shadow_footprint_residual": 0,
+      "hole_matches_background": true
+    },
+    "WRONG: shadow follows weight": {
+      "outside_changed_vs_source": 0,
+      "old_footprint_exact_background": 5223,
+      "old_footprint_samples": 8319,
+      "native_shadow_footprint_residual": 1297,
+      "moved_shadow_footprint_residual": 6070,
+      "hole_matches_background": true
+    },
+    "WRONG: shadow left on table": {
+      "outside_changed_vs_source": 0,
+      "old_footprint_exact_background": 8272,
+      "old_footprint_samples": 8319,
+      "native_shadow_footprint_residual": 7095,
+      "moved_shadow_footprint_residual": 1272,
+      "hole_matches_background": true
+    }
+  }
+}
