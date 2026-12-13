@@ -1,0 +1,13 @@
+# Spring-Rate Loft · warm threshold return
+
+[Paired evidence](pair.jpg) · [Return PNG](spring-rate-return.png) · [Source camera](https://github.com/techrote/wake13mapping/blob/660a41c42131fe0166ea6fbcc2870004d2355547/batches/cinematic-environments/2026-12-13T0014Z-spring-rate-loft/spring-rate-loft.png).
+
+Proposed view set `spring-rate-loft`: from two steps up in the amber threshold at right, look back toward the same workbench and leaded panes. The bronze iris now shows its rear housing and the crank has moved to image right; the warm metal jamb wraps the foreground. The cold window mass, kneehole-height wainscot, cream tripod and loose brass witness bob repeat. The rear spokes and bench-facing details are newly inferred, not a reconstructed mesh. No authored navigation node, matching plan or verified third landing view; threshold scale/handedness still requires a layout when selected.
+
+Both native views 1536×1024; return is ImageGen's untouched RGB, no crop/warp or parity merge. Source PNG blob `5ad2765a64fbeda6d91313f46c74c242d005d5a1`; return blob `9eab5727f61a56c65c5b6296a10131a8f0946911`, SHA-256 `9332afe80a623e316b84e264d1234260af5013b84705a5a3f806c24baebb2845`. Thumbnail and native hero forms reviewed; sight direction and warm/cold keying are visually plausible. Tags: return view, fixed camera, instrument loft, door test. Next make a small floor plan and one threshold rest-height witness before linking this view to gameplay.
+
+## Exact prompt
+
+```text
+Edit this original WAKE13 loft for a SECOND fixed camera, a return view from two steps up in the warm amber maintenance threshold in the upper right of the reference, looking into the SAME room. Do not create another room or repeat the viewpoint. The first reference will be used as the forward image. In this return shot show the hand-cranked creamy porcelain tripod iris tester from rear-quarter, with the rear of its brass aperture and crank, EXACT same three legs and scale, on the same dark glossy bench. Small brass teardrop bob and black-blue velvet stay at the same side of the tester on the bench, with optics and perspective physically sensible. Behind the bench the leaded arched black windows look out upon an icy rock and subtle stars; visible same height of steel panels beneath. Include warm jamb edge on right foreground, low stair threshold just at bottom rim, cold window light, reversed axis is legible; no additional exit or corridor invented. Quiet warm and cold chiaroscuro, highly tactile hero mechanism, enclosed human scale, no text, signage, people, UI. 3:2 single image. Behave like a second camera in a set, not a recomposed similar room.
+```
