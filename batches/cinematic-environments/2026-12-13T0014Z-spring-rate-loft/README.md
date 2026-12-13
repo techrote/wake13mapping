@@ -1,0 +1,15 @@
+# Spring-Rate Loft
+
+![Spring-Rate Loft](spring-rate-loft.png)
+
+A cramped orbital instrument workshop where an exposed hand-cranked iris serves as the readable mechanism behind the bench. Arrival from the warm stair threshold contrasts with silver light through the leaded glass. The iris is the strongest interaction study; the bob and its fine chain are secondary and not a required pickup. No story significance, game connection or inferred geography assigned.
+
+- Native 1536×1024 RGB, original untouched ImageGen source/output, Git blob `5ad2765a64fbeda6d91313f46c74c242d005d5a1` and SHA-256 `070bcf48c49129c0e52754329b825dfa084bed6ca10d03588d68222fd6ec48de`. No outside images were supplied; [Inversion Clinic](https://github.com/techrote/entsta-maps/blob/f3444f32bd0faa855bf49df677c2a8a22b5f9a86/batches/ongoing-concepts/2026-12-11T1410Z-inversion-clinic/the-inversion-clinic.png) is an art-direction witness only. Tags: fixed-camera, close interior, mechanical iris, leaded glass, amber threshold.
+- Visual review: at thumbnail size the white-trimmed tester and saturated doorway separate foreground from exit; native view has a full aperture rim and a visibly movable crank. The fine chain merges into velvet in places, so this is not a clean chain-removal candidate without backing work. No baked text or UI.
+- Next: try **fixed-camera iris open/closed** inside the fitted rim with the crank, highlights and doorway protected; do not duplicate the Limeglass ring pickup work. No geometry, alternate camera registration or runtime tested.
+
+## Exact prompt
+
+```text
+An original human-scale fixed-camera environment for a quiet tactile science-fiction point and click adventure. A small orbital spring chronometer test loft viewed from slightly below standing eye level, lens 38mm, composition over counter to many panes of thick leaded black glass looking out on distant stars and one cold icy rock. A single hand-cranked spring tester on left foreground, framed by open window rather than machinery: dark quiet brass mechanical iris in a cream porcelain tripod housing, tiny decorative blue ceramic wire bobbin, an unmistakable separate removable brass teardrop bob with a closed ring and delicate chain, resting on a smooth clean blue-black velvet square at a readable screen scale, clear negative space and soft contact shadow. In right middle distance the low stair rises only two risers toward a visibly open rectangular threshold into amber maintenance light, an intermediate passage one can click. Dull black enamel, oxidised tin, woven lead shielding and smoke-blued wood, retained wear without covering the clean scene in generic grunge. Asymmetric lighting, hard silver rim from starboard, warm reflection in side stair. Tactile grounded optical quality, subdued color and deep chiaroscuro, richly devised but empty. Use atmospheric light as a soft guide to the door, no false indications of interactive clutter. No typography or signage, no UI, no people, no icons, no rendering of a known game or book universe; one uninterrupted landscape image 3:2.
+```
