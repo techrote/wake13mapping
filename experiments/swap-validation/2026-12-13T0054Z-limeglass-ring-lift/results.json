@@ -1,0 +1,36 @@
+{
+  "size": [
+    1536,
+    1024
+  ],
+  "roi": [
+    180,
+    516,
+    592,
+    772
+  ],
+  "offset": [
+    10,
+    -28
+  ],
+  "rest_exact_opaque_pixels": 32121,
+  "rest_total_opaque_pixels": 32121,
+  "rest_total_changed": 20016,
+  "ring_witness": {
+    "rest_xy": [
+      233,
+      703
+    ],
+    "shifted_xy": [
+      243,
+      675
+    ],
+    "matches_backing": true,
+    "alpha": 0
+  },
+  "lift_diff_outside_roi": 0,
+  "exposed_old_footprint": 8319,
+  "exposed_exact_to_backing": 8319,
+  "wrong_control_old_pixels_retained": 8319,
+  "rest_lift_repeated_exact": true
+}
