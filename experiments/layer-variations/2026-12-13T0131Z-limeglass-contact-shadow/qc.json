@@ -1,0 +1,39 @@
+{
+  "size": [
+    1536,
+    1024
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "region_pixels": 15079,
+  "shadow_px": 7377,
+  "bbox": [
+    217,
+    669,
+    553,
+    752
+  ],
+  "max_alpha": 158,
+  "uncovered_region_pixels": 8648,
+  "rest_MAE_before_after": [
+    35.952127659574465,
+    16.224483502929388
+  ],
+  "machine_opaque_matches": 32121,
+  "changed_outside_shadow_mask": 0,
+  "lift_witness_clean": [
+    243,
+    675
+  ],
+  "shift": [
+    10,
+    -28
+  ],
+  "input_git_blobs": {
+    "original.png": "9f35e54d606ae6c39c91543fbd607421ac017c6a",
+    "patch.png": "2aca3a0f7dbb0d28173c86b04ab3d38ea9e9618b",
+    "weight.png": "6b8290cfb01d8b830c0096bc079315789b1bb857"
+  }
+}

@@ -1,0 +1,14 @@
+# Limeglass · independent contact shadow
+
+**Fixed-camera rest state.** Separate the tabletop contact shadow from the moving calibration weight before testing pickup. Keep the bronze and ivory, ring opening, pivot and base image registration. [Source / shadowed rest / lift with the shadow disabled](pair.jpg), left to right, native crops. [Contact shadow RGBA](contact-shadow.png) is 1536×1024, origin (0,0), blob `70dbc357a6f30caad80a661b13290e055cc4dd95`, with nonzero bounds [217,669,553,752). Composite order at rest: empty registered backing → contact shadow at (0,0) → existing weight at (0,0). At the +10,−28 lift, disable the tabletop contact layer instead of moving it with the prop; no new freely moving cast shadow is implied.
+
+Exact inputs (all pinned and verified):
+- [original.png](https://github.com/techrote/wake13mapping/blob/c6084d1d93ee50193f79070bbb9f440fedb742b4/batches/cinematic-environments/2026-12-12T2314Z-limeglass-tension-office/limeglass-tension-office.png) · blob `9f35e54d606ae6c39c91543fbd607421ac017c6a`.
+- [patch.png](https://github.com/techrote/wake13mapping/blob/154f08dad93c4aca3ee5f0cc30edd27ed7a95282/experiments/backing-recovery/2026-12-13T0031Z-limeglass-empty-plinth/backing-patch.png) · blob `2aca3a0f7dbb0d28173c86b04ab3d38ea9e9618b`.
+- [weight.png](https://github.com/techrote/wake13mapping/blob/7f3e0f4c2249e9ded016e554b5bdf5acc67405eb/experiments/layer-separation/2026-12-13T0024Z-limeglass-ring-weight/layer.png) · blob `6b8290cfb01d8b830c0096bc079315789b1bb857`.
+
+[Reproducer](shadow.py) fits a neutral attenuation from known pixels in the documented contact footprint (same polygons as the backing donor, smoothed at 1.2 px and feathered inward). Uses the existing cleaned plate as an inferred background, not new ImageGen pixels. The RGB fit is in 8-bit preview space, not a calibrated lighting model. An independent layer has 7,377 nonzero alpha pixels; zero pixels change outside the contact mask when enabled, and all 32,121 opaque weight pixels remain exact. Mean absolute RGB error in the unobscured contact region falls from **35.95 to 16.22/255** against the original rest. The lifted ring check at (243,675) still resolves to backing. [QC data](qc.json); comparison JPEG blob `b4984900e4eb0c58d540d8d3f9a30194858bde08`.
+
+The source's darkest oblique streak is not fully reproduced; the clean plate cannot reveal the true underlying stone, and the pale lower-ring edge remains visible when lifted. Treat this as a static state candidate, not an exact replay or a pickup release. Next tackle the ring-edge matte against a dark and a light backing without touching opaque bronze. No navigation, animation, physical lighting, or runtime claims.
+
+Tags: point-and-click, Limeglass, fixed camera, contact shadow, calibration weight, registered state.
