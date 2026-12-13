@@ -1,0 +1,18 @@
+{
+  "source": [
+    1536,
+    1024
+  ],
+  "patch_bbox": [
+    201,
+    559,
+    573,
+    761
+  ],
+  "changed_pixels": 52703,
+  "outside": 0,
+  "ring_open_xy": [
+    233,
+    703
+  ]
+}
